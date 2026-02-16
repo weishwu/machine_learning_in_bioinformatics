@@ -1,0 +1,37 @@
+- Types of ML
+  - supervised: labelled data and specific outcomes
+  - unsupervised: discover patterns from unlabelled data
+  - reinforcement: best for decision making tasks involving trial and error
+
+- applications in bioinformatics:
+  - genomic: identify mutations, classify genes, predict regulatory elements
+  - protein structure prediction: e.g. alphafold
+  - drug discovery: predict drug-target interactions, QSAR modeling
+  - disease prediction and biomarker discovery: use gene expression data for disease classification
+
+- Tools and frameworks
+  - python:
+    - scikit-learn: classical ML algorithms
+    - TensorFlow & PyTorch: deep learning frameworks for sequence data, image analysis, etc
+  - R packages:
+    - caret: simplifies training and tuning ML models
+    - bioconductor: for analyzing genomic and transcriptomic data
+
+- Data preprocessing techs
+  - handling missing data: imputation (mean, median, kNN), or deletion of incomplete rows/columns
+  - data normalization: min-max scaling, z-score
+  - remove duplicates: eliminate redundant rows or features
+  - encoding categorical data common methods:
+    - one-hot encoding: binary representation of categories (e.g. hot, warm, cold -> 001, 010, 100)
+    - label encoding: assigning integers to categories
+  - feature selection and extraction
+    - select biological relevant features:
+      - statistical tests: e.g. t-tests, ANOVA
+      - feature importance from ML models (e.g. random forests)
+    - creat new features from existing data: PCA, t-SNE, UMAP
+  - visualization: 
+    - common techs: heatmaps, scatter plots, box plots
+    - tools: python (Matplotlib, Seaborn), R (ggplot2)
+  - dimensionality reduction
+    - reduces computation time, avoids overfitting
+    - PCA, t-SNE, UMAP
